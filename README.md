@@ -1,7 +1,7 @@
 ### About me
 
 - My name is Anh Tran (Violet for work).
-- I'm a **Backend Developer** 👩‍💻.
+- I'm a **Senior Backend Engineer** 👩‍💻.
 - My work mostly focused on building things using **Go**, **Javascript**, **SQL**, and **AWS**.
 <!-- 
 ![Japananh's GitHub stats](https://github-readme-stats.vercel.app/api?username=japananh&theme=buefy&show_icons=true)
@@ -17,7 +17,7 @@
 
 ### Blog posts
 
-**New site**: https://thewriteratheart.com
+**New site**: https://japananh.github.io/
 
 **Old posts at Hashnode:**
 
