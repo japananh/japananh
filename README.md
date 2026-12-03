@@ -17,7 +17,7 @@
 
 ### Blog posts
 
-**New site**: https://japananh.github.io/
+**New site**: https://japananh.github.io/blog
 
 **Old posts at Hashnode:**
 
